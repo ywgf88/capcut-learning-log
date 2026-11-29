@@ -40,11 +40,14 @@
 ## 目录
 
 - `HOW-TO-STUDY.md` 学习方法：三遍法、时间分配、素材准备
-- `lessons/` 14 份手把手精讲：点哪里、看到什么、怎么验收、常见坑（已全部补齐）
+- `lessons/` 14 份手把手精讲：点哪里、看到什么、怎么验收、常见坑
 - `plan/` 每天的任务卡：练习任务 + 验收标准
 - `logs/` 你自己的每日记录
 - `templates/` 日志模板、项目简报模板
-- `reference/` 资源清单、快捷键速查、导出参数速查
+- `reference/resources.md` 课程与视频清单（按天对齐）
+- `reference/ai-features.md` AI 功能地图：入口、适用场景、坑、先学哪三个
+- `reference/shortcuts.md` 快捷键速查
+- `reference/export-settings.md` 导出参数速查
 - `assets/` 截图与练习成片
 - `PROGRESS.md` 14 天打卡表
 
