@@ -59,3 +59,9 @@
 ## 对应视频
 
 官方手册第 7 节「蒙版功能用法详解」2 分钟、第 8 节「混合模式功能用法详解」2 分 33 秒；补充看「画中画的四种常用方法」。
+
+- 官方第 7 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/7?page_enter_from=videocut_pc>
+- 官方第 8 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/8?page_enter_from=videocut_pc>
+- 画中画的四种常用方法：<https://www.iesdouyin.com/share/video/7624837225343126818>
+- 画中画与蒙版的运用和讲解：<https://www.iesdouyin.com/share/video/7671108988428680613>
+- 蒙版分屏效果（电脑版详细）：<https://www.iesdouyin.com/share/video/7643649833777007882>

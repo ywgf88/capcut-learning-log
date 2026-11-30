@@ -76,3 +76,7 @@
 ## 对应视频
 
 官方手册第 5 节「音频的功能应用和处理」3 分 32 秒；再搜「剪映 自动踩点」看一支 2 分钟短教程。
+
+- 官方第 5 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/5?page_enter_from=videocut_pc>（若没切到第 5 节，在目录点「音频的功能应用和处理」）
+- 自动踩点搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20自动踩点>
+- 自动踩点搜索（抖音）：<https://www.douyin.com/search/剪映自动踩点>

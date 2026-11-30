@@ -57,3 +57,8 @@
 ## 对应视频
 
 官方手册第 3 节「转场、特效、贴纸功能详解」3 分 55 秒；第 6 节「关键帧功能用法详解」2 分钟。
+
+- 官方第 3 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/3?page_enter_from=videocut_pc>
+- 官方第 6 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/6?page_enter_from=videocut_pc>
+- 文字入场动画（B 站）：<https://search.bilibili.com/all?keyword=剪映%20文字入场动画>
+- 抖音搜索：<https://www.douyin.com/search/剪映文字入场动画>

@@ -48,3 +48,7 @@
 ## 对应视频
 
 官方手册第 3 节「转场、特效、贴纸功能详解」；再搜「剪映 代理模式」。
+
+- 官方第 3 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/3?page_enter_from=videocut_pc>
+- 代理模式与全局设置（零基础剪辑教程）：<https://www.iesdouyin.com/share/video/7601477830232345856>
+- 代理模式搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20代理模式>

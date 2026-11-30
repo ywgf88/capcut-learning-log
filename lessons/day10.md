@@ -56,3 +56,8 @@
 ## 对应视频
 
 「一分钟带你彻底了解抠像的用法」；「视频抠像一学就会」；进阶看「绿幕视频抠像」。
+
+- 一分钟带你彻底了解抠像的用法：<https://www.iesdouyin.com/share/video/7630621443952266537>
+- 视频抠像一学就会（智能抠像 + 色度抠图）：<https://www.iesdouyin.com/share/video/7149530036750552351>
+- 绿幕抠像进阶（透明通道、强度与边缘）：<https://www.iesdouyin.com/share/video/7535693152741608738>
+- 更多候选（B 站）：<https://search.bilibili.com/all?keyword=剪映%20抠像>

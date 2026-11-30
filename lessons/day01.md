@@ -52,6 +52,10 @@
 - [ ] 知道草稿不会再存在 C 盘了
 
 > 对应视频：官方《剪映专业版入门手册》第 1 节「初识剪映专业版界面和功能」（6 分 56 秒），看前 4 分钟就够。
+>
+> - 官方第 1 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/1?page_enter_from=videocut_pc>（打开后若没切到第 1 节，在左侧目录点「初识剪映专业版界面和功能」）
+> - 零基础保姆级 35 分钟（想先建立整体框架就看这支）：<https://www.iesdouyin.com/share/video/7661541468225424666>
+> - 10 分钟快速上手（启动器与主体界面）：<https://www.iesdouyin.com/share/video/7302615345074883867>
 
 ---
 

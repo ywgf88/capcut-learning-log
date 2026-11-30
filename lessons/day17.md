@@ -59,3 +59,7 @@
 ## 对应视频
 
 搜「剪映 音色克隆」「剪映 数字人」各看一支 2–3 分钟实操；`reference/ai-features.md` 第四节有完整功能表。
+
+- 音色克隆搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20音色克隆>
+- 数字人搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20数字人>
+- 抖音搜索：<https://www.douyin.com/search/剪映音色克隆数字人>

@@ -76,3 +76,6 @@ AI 删完的通病是「跳切感」：语气接不上、画面瞬移。三个�
 ## 对应视频
 
 官方入门手册没有这节，看 `reference/ai-features.md` 第二节的操作说明；再搜「剪映 智能剪口播」看 2 分钟实操。
+
+- 智能剪口播搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20智能剪口播>
+- 抖音搜索：<https://www.douyin.com/search/剪映智能剪口播>

@@ -120,3 +120,9 @@
 ## 对应视频
 
 搜「剪映 录音配音 教程」「剪映 文本朗读 音色」「剪映 声音克隆」，各挑一支 2–3 分钟的跟着做一遍。官方手册第 5 节「音频的功能应用和处理」里有录音与朗读的入口演示。
+
+- 官方第 5 节直达（录音 / 朗读入口）：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/5?page_enter_from=videocut_pc>
+- 录音配音（B 站）：<https://search.bilibili.com/all?keyword=剪映%20录音配音%20教程>
+- 文本朗读音色（B 站）：<https://search.bilibili.com/all?keyword=剪映%20文本朗读%20音色>
+- 声音克隆（B 站）：<https://search.bilibili.com/all?keyword=剪映%20声音克隆>
+- 抖音一次搜齐：<https://www.douyin.com/search/剪映配音教程>

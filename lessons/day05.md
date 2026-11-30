@@ -73,3 +73,7 @@
 ## 对应视频
 
 官方手册第 4 节「如何给视频快速上字幕」3 分 5 秒。
+
+- 官方第 4 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/4?page_enter_from=videocut_pc>（若没切到第 4 节，在目录点「如何给视频快速上字幕？」）
+- 字幕样式与批量统一（B 站）：<https://search.bilibili.com/all?keyword=剪映%20字幕%20样式%20统一>
+- 抖音搜索：<https://www.douyin.com/search/剪映字幕样式统一>

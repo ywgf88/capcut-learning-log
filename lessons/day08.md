@@ -76,3 +76,8 @@
 ## 对应视频
 
 官方手册第 10 节「调色：如何给画面调色」4 分 27 秒。
+
+- 官方第 10 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/10?page_enter_from=videocut_pc>（若没切到第 10 节，在目录点「调色：如何给画面调色？」）
+- HSL 调色（B 站）：<https://search.bilibili.com/all?keyword=剪映%20HSL%20调色>
+- LUT 导入（B 站）：<https://search.bilibili.com/all?keyword=剪映%20LUT%20导入>
+- 抖音搜索：<https://www.douyin.com/search/剪映调色教程>

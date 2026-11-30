@@ -64,3 +64,7 @@ AI 文案的三个通病，逐个改：
 ## 对应视频
 
 「剪映 AI 文字成片」官方宣传片 3 分钟；再搜「剪映 AI 文字成片 分镜修改」看一支实操。
+
+- AI 文字成片搜索（B 站）：<https://search.bilibili.com/all?keyword=剪映%20AI%20文字成片>
+- 分镜修改实操（B 站）：<https://search.bilibili.com/all?keyword=剪映%20AI%20文字成片%20分镜修改>
+- 抖音搜索：<https://www.douyin.com/search/剪映AI文字成片>

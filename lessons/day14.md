@@ -57,3 +57,5 @@
 ## 对应视频
 
 无。按本仓库结构整理。
+
+- 整理时可对照官方课程目录，把还没看过的节补进笔记：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/1?page_enter_from=videocut_pc>

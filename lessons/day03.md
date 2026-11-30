@@ -65,3 +65,7 @@
 ## 对应视频
 
 今天没有固定课程，练的是判断力。想看别人怎么删，搜「口播 粗剪 节奏」，挑 2 分钟左右的实操看。
+
+- B 站搜索入口（挑播放量高的 2 分钟实操）：<https://search.bilibili.com/all?keyword=口播%20粗剪%20节奏>
+- 抖音搜索入口：<https://www.douyin.com/search/口播粗剪节奏>
+- 想看基本功可回看剪映专业版教学第一集：<https://www.iesdouyin.com/share/video/7327639141603200268>

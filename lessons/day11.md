@@ -48,3 +48,7 @@
 ## 对应视频
 
 官方手册第 9 节「曲线变速功能用法详解」1 分 51 秒；再搜「剪映 光流法 慢放」。
+
+- 官方第 9 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/9?page_enter_from=videocut_pc>（若没切到第 9 节，在目录点「曲线变速功能用法详解」）
+- 光流法慢放（B 站）：<https://search.bilibili.com/all?keyword=剪映%20光流法%20慢放>
+- 抖音搜索：<https://www.douyin.com/search/剪映光流法慢放>

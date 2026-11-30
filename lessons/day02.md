@@ -76,3 +76,6 @@
 ## 对应视频
 
 官方手册第 2 节「时间线的用法详解」，6 分 38 秒。
+
+- 官方第 2 节直达：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/2?page_enter_from=videocut_pc>（若没切到第 2 节，在目录点「时间线的用法详解」）
+- 补充：剪映专业版教学第一集（基础操作，含时间线拖拽与预览轴）：<https://www.iesdouyin.com/share/video/7327639141603200268>

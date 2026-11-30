@@ -21,6 +21,28 @@
 | 9 | 曲线变速功能用法详解 | 1:51 | Day11 |
 | 10 | 调色：如何给画面调色 | 4:27 | Day08 |
 
+### 每节直达链接
+
+点开就是对应该节的页面；如果页面停在别的节，从左侧目录点同名课程即可。
+
+1. 初识剪映专业版界面和功能：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/1?page_enter_from=videocut_pc>
+2. 时间线的用法详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/2?page_enter_from=videocut_pc>
+3. 转场、特效、贴纸功能详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/3?page_enter_from=videocut_pc>
+4. 如何给视频快速上字幕：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/4?page_enter_from=videocut_pc>
+5. 音频的功能应用和处理：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/5?page_enter_from=videocut_pc>
+6. 关键帧功能用法详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/6?page_enter_from=videocut_pc>
+7. 蒙版功能用法详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/7?page_enter_from=videocut_pc>
+8. 混合模式功能用法详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/8?page_enter_from=videocut_pc>
+9. 曲线变速功能用法详解：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/9?page_enter_from=videocut_pc>
+10. 调色：如何给画面调色：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/10?page_enter_from=videocut_pc>
+
+### 搜教程的固定入口
+
+- B 站搜索（把关键词拼在 `keyword=` 后面）：`https://search.bilibili.com/all?keyword=剪映 自动踩点`
+- 抖音搜索（把关键词拼在路径后面）：`https://www.douyin.com/search/剪映自动踩点`
+
+各天 `lessons/` 的「对应视频」里已经按上面两种写法填好了直达或搜索链接，不用再自己找。
+
 ## 每天主看什么
 
 | 天 | 主看 | 补充 |

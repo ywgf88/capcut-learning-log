@@ -56,3 +56,6 @@
 ## 对应视频
 
 不学新东西。回看前六天 `lessons/` 和自己的 `logs/`。
+
+- 想补基础可以回看零基础保姆级 35 分钟（按需跳段）：<https://www.iesdouyin.com/share/video/7661541468225424666>
+- 或 10 分钟快速上手（界面分区）：<https://www.iesdouyin.com/share/video/7302615345074883867>

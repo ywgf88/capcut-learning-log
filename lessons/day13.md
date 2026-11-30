@@ -64,3 +64,6 @@
 ## 对应视频
 
 不学新东西。前面 12 天的 `lessons/` 就是今天的工具书。
+
+- 需要查具体功能入口时，官方入门手册目录页可随时回看：<https://www.capcut.cn/learning/topic_detail/7128272592783428894/1?page_enter_from=videocut_pc>
+- 快捷键速查见仓库 `reference/shortcuts.md`，导出参数见 `reference/export-settings.md`
